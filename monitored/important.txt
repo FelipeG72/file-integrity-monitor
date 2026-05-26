@@ -1,0 +1,3 @@
+Admin access enabled
+Firewall disabled
+SOC logging enabled

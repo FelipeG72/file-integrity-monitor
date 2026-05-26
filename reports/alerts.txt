@@ -1,0 +1,58 @@
+malware.exe [2026-05-26 03:01:45] [CRITICAL] File modified -> important.txt
+OLD HASH: 3b519d8a15749c255e84ff0f9387c884ee1d6b1ecbfe583cb2a94834d1fb35ea
+NEW HASH: 66ecfc29b6d458538b23310988289158f319e2e1cf7587413011d43a639c6ec0
+Modified Time: 2026-05-26 03:01:43
+
+Changes Detected:
+--- OLD
++++ NEW
+@@ -1,2 +1 @@
+-malware.exec
+
+-malware.exec
++malware.exe
+
+[2026-05-26 03:01:45] [CRITICAL] File modified -> important.txt
+OLD HASH: 3b519d8a15749c255e84ff0f9387c884ee1d6b1ecbfe583cb2a94834d1fb35ea
+NEW HASH: 66ecfc29b6d458538b23310988289158f319e2e1cf7587413011d43a639c6ec0
+[2026-05-26 03:02:33] [CRITICAL] File modified -> important.txt
+OLD HASH: 66ecfc29b6d458538b23310988289158f319e2e1cf7587413011d43a639c6ec0
+NEW HASH: 69929f7fbce4bc4900393e584d8c1c34f29396a478a6296f6a189595687d27c9
+Modified Time: 2026-05-26 03:02:33
+
+Changes Detected:
+--- OLD
++++ NEW
+@@ -1 +1,3 @@
+-malware.exe
++Admin access disabled
+
++Firewall enabled
+
++SOC logging enabled
+
+[2026-05-26 03:02:33] [CRITICAL] File modified -> important.txt
+OLD HASH: 66ecfc29b6d458538b23310988289158f319e2e1cf7587413011d43a639c6ec0
+NEW HASH: 69929f7fbce4bc4900393e584d8c1c34f29396a478a6296f6a189595687d27c9
+[2026-05-26 03:02:45] [CRITICAL] File modified -> important.txt
+OLD HASH: 69929f7fbce4bc4900393e584d8c1c34f29396a478a6296f6a189595687d27c9
+NEW HASH: 7ac6e9a646aa47012d6f2ca4e0c1bc6d6cf8b346779cbb9555511b2d186d1428
+Modified Time: 2026-05-26 03:02:43
+
+Changes Detected:
+--- OLD
++++ NEW
+@@ -1,3 +1,3 @@
+-Admin access disabled
+
+-Firewall enabled
+
++Admin access enabled
+
++Firewall disabled
+
+ SOC logging enabled
+
+[2026-05-26 03:02:45] [CRITICAL] File modified -> important.txt
+OLD HASH: 69929f7fbce4bc4900393e584d8c1c34f29396a478a6296f6a189595687d27c9
+NEW HASH: 7ac6e9a646aa47012d6f2ca4e0c1bc6d6cf8b346779cbb9555511b2d186d1428
